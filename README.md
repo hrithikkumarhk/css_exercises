@@ -1,1 +1,2 @@
-# css_exercises
+# PRACTICE HTML/CSS
+# LEARN FROM TOP
